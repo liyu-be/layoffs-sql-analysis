@@ -1,0 +1,101 @@
+company,YEAR(`date`),SUM(total_laid_off)
+Google,2023,12000
+Meta,2022,11000
+Amazon,2022,10150
+Microsoft,2023,10000
+Ericsson,2023,8500
+Salesforce,2023,8000
+Amazon,2023,8000
+Uber,2020,7525
+Dell,2023,6650
+Philips,2023,6000
+Booking.com,2020,4375
+Cisco,2022,4100
+Peloton,2022,4084
+Philips,2022,4000
+Carvana,2022,4000
+IBM,2023,3900
+Twitter,2022,3700
+Bytedance,2021,3600
+Better.com,2022,3000
+SAP,2023,3000
+Groupon,2020,2800
+"Byju's",2022,2500
+Katerra,2021,2434
+Gopuff,2022,2300
+Crypto.com,2022,2260
+Swiggy,2020,2250
+Zillow,2021,2000
+PayPal,2023,2000
+Airbnb,2020,1900
+Instacart,2021,1877
+WhiteHat Jr,2021,1800
+Wayfair,2023,1750
+Yahoo,2023,1600
+Twilio,2023,1500
+OLX Group,2023,1500
+"Byju's",2023,1500
+PaisaBazaar,2020,1500
+Agoda,2020,1500
+Unacademy,2022,1500
+PuduTech,2022,1500
+Ola,2020,1400
+Stitch Fix,2020,1400
+Redfin,2022,1332
+Lam Research,2023,1300
+Vacasa,2023,1300
+Toast,2020,1300
+GoTo Group,2022,1300
+Stone,2020,1300
+Zoom,2023,1300
+Snap,2022,1280
+DoorDash,2022,1250
+OYO,2020,1250
+Ola,2022,1200
+Coinbase,2022,1160
+Shopify,2022,1120
+Vedantu,2022,1109
+Capital One,2023,1100
+Kraken,2022,1100
+Salesforce,2022,1090
+Doma,2022,1075
+Yelp,2020,1063
+Robinhood,2022,1053
+Stripe,2022,1050
+Butler Hospitality,2022,1000
+Magic Leap,2020,1000
+Invitae,2022,1000
+Salesforce,2020,1000
+Noom,2022,995
+Lyft,2020,982
+LinkedIn,2020,960
+NetApp,2023,960
+OneTrust,2022,950
+Coinbase,2023,950
+Curefit,2020,920
+Jumia,2022,900
+Better.com,2021,900
+TripAdvisor,2020,900
+Black Shark,2023,900
+Juul,2020,900
+Wayfair,2022,870
+Loft,2022,855
+Playtika,2022,850
+WeWork,2020,850
+Gorillas,2022,840
+Rivian,2022,840
+GoHealth,2022,800
+Shutterfly,2021,800
+Klarna,2022,800
+Arrival,2023,800
+Twilio,2022,800
+Flywheel Sports,2020,784
+Lyft,2022,760
+Cazoo,2022,750
+Sema4,2022,750
+Reef,2022,750
+Compass,2022,721
+Intuit,2020,715
+MakeMyTrip,2020,700
+Amdocs,2023,700
+MindBody,2020,700
